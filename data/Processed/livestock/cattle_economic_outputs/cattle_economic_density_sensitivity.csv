@@ -1,0 +1,4 @@
+scenario,cattle_per_ha,area_ha,production_value_per_ha_eur_year
+Higher density (mean + 1 SD),4.069468185119224,15891.265653943277,17513.053439359453
+Central estimate (implied overall density),2.3995365190174835,26950.621291848238,10326.462666771431
+Lower density (mean - 1 SD),0.7897732484335582,81882.99632617962,3398.808020018517

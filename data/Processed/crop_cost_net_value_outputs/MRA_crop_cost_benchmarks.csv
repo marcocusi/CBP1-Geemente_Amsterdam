@@ -1,0 +1,16 @@
+﻿yield_group,variable_cost_eur_ha,contract_work_eur_ha,cost_eur_ha,country,reference_period,source,confidence,cost_coverage,source_url
+Winter wheat,726.0,183.0,909.0,Netherlands,2024,WUR Agrimatie,medium,allocated variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Spring wheat,726.0,183.0,909.0,Netherlands,2024,WUR Agrimatie,low-medium,wheat category proxy: variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Winter barley,518.0,190.0,708.0,Netherlands,2024,WUR Agrimatie,medium,allocated variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Spring barley,518.0,190.0,708.0,Netherlands,2024,WUR Agrimatie,low-medium,barley category proxy: variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Seed potatoes,5339.0,152.0,5491.0,Netherlands,2024,WUR Agrimatie,medium,allocated variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Ware potatoes,3463.0,440.0,3903.0,Netherlands,2024,WUR Agrimatie,medium,allocated variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Starch potatoes,2050.0,235.0,2285.0,Netherlands,2024,WUR Agrimatie,medium,allocated variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Sugar beet,1053.0,501.0,1554.0,Netherlands,2024,WUR Agrimatie,medium,allocated variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Yellow seed onions,3198.0,514.0,3712.0,Netherlands,2024,WUR Agrimatie,medium,seed-onion category; variable costs + contract work,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Red seed onions,3198.0,514.0,3712.0,Netherlands,2024,WUR Agrimatie,low-medium,yellow/common seed-onion cost proxy,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Onion sets (2nd year),3198.0,514.0,3712.0,Netherlands,2024,WUR Agrimatie,low,seed-onion proxy; production system differs,https://agrimatie.nl/Binternet.aspx?ID=14&lang=0&menu=none
+Oats,,,655.61,Germany (Saxony-Anhalt),2022–2024 average,LLG Prozesskosten im Ackerbau 2025,medium,process costs,https://llg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/LLFG/Dokumente/04_themen/betriebswirtschaft/prozesskosten/bw_prozess_25.pdf
+Triticale,,,727.13,Germany (Saxony-Anhalt),2020–2024 average,LLG Prozesskosten im Ackerbau 2025,medium,process costs,https://llg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/LLFG/Dokumente/04_themen/betriebswirtschaft/prozesskosten/bw_prozess_25.pdf
+Silage maize,,,1594.0,Netherlands,2020–2023 average,WUR field-trial benchmark,low-medium,conventional field-trial cost estimate,https://www.wur.nl/
+Grain rye,,,770.0,Germany (single farm observation),2024,Individual farm example,low,individual observation; not national average,

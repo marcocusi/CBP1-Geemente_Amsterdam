@@ -1,0 +1,24 @@
+cbs_crop,yield_t_ha,production_type,reference_year,region,source,source_url
+"Wheat, winter",9.5,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+"Wheat, spring",6.6,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+"Barley, winter",8.6,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+"Barley, spring",6.7,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Rye,3.5,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Oats,4.7,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Triticale,5.4,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Grain maize,11.4,grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Silage maize,47.3,forage_fresh,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Corn cob mix,13.0,feed_grain,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Brown beans,2.9,pulse,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Oilseed rape,3.7,oilseed,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Fibre flax,5.2,fibre,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Chicory,48.2,root_crop,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Hemp,8.3,fibre,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Ware potatoes,50.8,tuber,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Seed potatoes,38.7,planting_material,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Starch potatoes,44.5,industrial_tuber,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Sugar beet,91.2,sugar_crop,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Seed onions total,53.2,vegetable,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Yellow seed onions,54.3,vegetable,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Red seed onions,48.5,vegetable,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG
+Second-year sets and plant onions,49.6,planting_material,2025,Netherlands,CBS StatLine 85636ENG,https://www.cbs.nl/en-gb/figures/detail/85636ENG

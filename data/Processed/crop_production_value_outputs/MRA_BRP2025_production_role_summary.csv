@@ -1,0 +1,7 @@
+﻿production_role,estimate_status,parcels,area_ha,estimated_production_t
+conditional,conditional classification,469,1033.7339,0.0
+excluded,not estimated,35474,10445.5091,0.0
+food,estimated,1941,10215.7204,402238.34385
+food,no CBS yield match,622,1606.428,0.0
+forage,estimated,670,1868.0103,88356.88719
+forage,no CBS yield match,33130,33655.5801,0.0

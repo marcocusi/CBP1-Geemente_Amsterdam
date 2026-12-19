@@ -1,0 +1,5 @@
+﻿rel_anoniem,PAND_ID,VRAAGOMSCH,RAV_CODE,RAV_CODE_OMS,GEM_AANTAL_DIEREN,JAAR_INGEBRUIKNAME,X,Y,source_row_id,livestock_group,animal_count_missing,coordinate_valid,coordinate_status,exact_duplicate_group_size,is_exact_duplicate_group,is_repeated_exact_row
+3970B2C284EC7D1,,HUISVESTING KIPPEN,E33,STAL MET MIXLUCHTVENTILATIE (E3.3),3001.0,1968.0,0,0,57091,chickens,False,False,missing_or_zero_coordinate,1,False,False
+26807A2D0961B84,,HUISVESTING RUNDVEE,A3100,OVERIGE HUISVESTINGSSYSTEMEN (A3.100),,1970.0,0,0,65243,cattle,True,False,missing_or_zero_coordinate,1,False,False
+383593D5B195F8A,,HUISVESTING RUNDVEE,A2100,OVERIGE HUISVESTINGSSYSTEMEN (A2.100),18.0,2021.0,0,0,67339,cattle,False,False,missing_or_zero_coordinate,1,False,False
+67FA6457F3207E7,,HUISVESTING RUNDVEE,A2100,OVERIGE HUISVESTINGSSYSTEMEN (A2.100),,2010.0,0,0,68851,cattle,True,False,missing_or_zero_coordinate,1,False,False

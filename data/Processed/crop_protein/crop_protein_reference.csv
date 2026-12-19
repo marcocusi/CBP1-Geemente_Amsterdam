@@ -1,0 +1,18 @@
+crop_group,2022,2023,2024,2025,yield_t_ha,protein_g_100g,product_basis,protein_note,protein_kg_per_tonne,protein_kg_ha
+Winter wheat,8.3,9.3,7.2,9.5,8.575,13.2,dry grain,indicative cereal composition proxy,132.0,1131.8999999999999
+Spring wheat,6.7,8.0,6.2,6.6,6.875,13.2,dry grain,same wheat proxy,132.0,907.5
+Winter barley,6.2,9.3,6.7,8.6,7.699999999999999,12.5,dry grain,indicative cereal composition proxy,125.0,962.4999999999999
+Spring barley,6.6,8.9,5.9,6.7,7.0249999999999995,12.5,dry grain,same barley proxy,125.0,878.1249999999999
+Grain rye,5.0,4.0,2.5,3.5,3.75,10.3,dry grain,indicative cereal composition proxy,103.0,386.25
+Oats,5.7,5.5,4.3,4.7,5.05,13.2,dry grain,indicative cereal composition proxy,132.0,666.6
+Triticale,6.7,3.5,3.7,5.4,4.824999999999999,13.0,dry grain,indicative cereal composition proxy,130.0,627.2499999999999
+Grain maize,,11.7,11.2,11.4,11.433333333333332,9.4,dry grain,indicative grain composition proxy,94.0,1074.7333333333331
+Fibre flax,6.1,5.2,5.5,5.2,5.5,,seed/fibre output unclear,no protein value assigned; fibre yield is not edible seed yield,,
+Chicory,43.5,40.6,43.4,48.2,43.925,1.7,fresh root,indicative root composition proxy,17.0,746.7249999999999
+Hemp,,8.4,7.3,8.3,8.0,,seed/fibre output unclear,no protein value assigned; hemp fibre yield is not seed yield,,
+Ware potatoes,52.9,42.6,43.4,50.8,47.425,2.0,fresh tuber,indicative composition proxy,20.0,948.5
+Seed potatoes,38.0,40.3,36.7,38.7,38.425,2.0,fresh tuber,proxy only; planting material is not food output,20.0,768.5
+Starch potatoes,44.7,,43.5,44.5,44.23333333333333,2.0,fresh tuber,proxy only; starch crop output is not equivalent to edible protein,20.0,884.6666666666665
+Yellow seed onions,,38.6,47.2,54.3,46.70000000000001,1.1,fresh bulb,indicative composition proxy,11.0,513.7000000000002
+Red seed onions,,41.9,44.4,48.5,44.93333333333334,1.1,fresh bulb,same onion proxy,11.0,494.2666666666667
+Onion sets (2nd year),,49.1,46.4,49.6,48.36666666666667,1.1,planting material/bulb,provisional proxy; end-use needs confirmation,11.0,532.0333333333333

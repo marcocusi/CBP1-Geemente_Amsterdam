@@ -1,0 +1,5 @@
+check,value
+Soil polygons without soilunit_code,0.0
+Soil polygons without normalsoilprofile_id,0.0
+Crop intersection area with missing soilunit_code (ha),0.0
+Cattle allocated area with missing soilunit_code (ha),0.0

@@ -1,0 +1,55 @@
+
+# Python environments
+.venv/
+.venv_new/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Temporary and log files
+*.tmp
+*.log
+
+# QGIS backup files
+*.qgz~
+*.qgs~
+
+# IDE settings
+.vscode/
+.idea/
+
+# Python environments
+.venv/
+.venv_new/
+venv/
+env/
+
+# Raw large datasets
+data/Raw/brpgewaspercelen_definitief_2025.gpkg
+data/Raw/cbsgebiedsindelingen2025.gpkg
+data/Raw/soil/BRO_DownloadBodemkaart.gpkg
+
+# Intermediate BRP layers
+data/Processed/bpr_mra_2025.gpkg
+data/Processed/brp_mra_2025_classified.gpkg
+
+# Large intermediate spatial outputs
+data/Processed/crop_protein/crop_protein_parcels.gpkg
+data/Processed/livestock/candidate_parcels_500m.gpkg
+data/Processed/livestock/candidate_parcels_500m_agricultural.gpkg
+data/Processed/Soil/soil_overlay_outputs/crop_soil_intersection.gpkg
+
+# Temporary GeoPackage files
+*.gpkg-shm
+*.gpkg-waldata/Processed/MRA_Parcel_Level_Land_Economics_protein.gpkg
+data/Processed/bpr_mra_2025_classified_v4.gpkg
+data/Processed/MRA_Parcel_Level_Land_Economics_protein.gpkg

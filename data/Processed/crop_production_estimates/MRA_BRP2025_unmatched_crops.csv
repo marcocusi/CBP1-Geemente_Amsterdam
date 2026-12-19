@@ -1,0 +1,61 @@
+﻿gewas,v4_yield_group,v4_yield_source_crop,parcels,area_ha
+"Grasland, blijvend","Permanent, temporary or natural grassland",CBS / WUR grassland and forage dry-matter statistics; exact source to verify,25742,24495.929
+"Grasland, tijdelijk","Permanent, temporary or natural grassland",CBS / WUR grassland and forage dry-matter statistics; exact source to verify,2517,4692.0695
+"Grasland, natuurlijk. Met landbouwactiviteiten.","Permanent, temporary or natural grassland",CBS / WUR grassland and forage dry-matter statistics; exact source to verify,4865,4453.9207
+"Kroten/rode bieten, productie",Red beet,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),50,229.025
+"Spruitkool/spruitjes, productie",Spruitkool/spruitjes,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,28,221.4034
+"Winterpeen, productie",Carrot; production vs seed distinguished,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),43,196.0077
+"Pompoen, productie",Root / tuber crop; species-specific,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),78,90.40610000000001
+"Knolselderij, productie",Root / tuber crop; species-specific,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),12,87.4275
+"Stamsperziebonen (=stamslabonen), productie",Stamsperziebonen (=stamslabonen),CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,44,83.5524
+"Spinazie, productie",Spinazie,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,15,78.1466
+Knoflook,Knoflook,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,15,76.66460000000001
+"Pastinaak, productie",Parsnip,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),23,73.5589
+"Witte kool, productie",Witte kool,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,44,65.2519
+"Broccoli, productie",Broccoli,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,22,58.102199999999996
+"Mais, suiker-",Sweet corn / grain for human consumption,CBS agricultural / horticultural crop statistics; exact sweet-corn variable to verify,30,52.0209
+Zonnebloemen,Sunflower seed,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),12,46.7248
+"Peterselie, productie",Peterselie,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,6,23.6155
+"Prei, winter, productie","Prei, winter",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,8,20.6224
+"Rodekool, productie",Rodekool,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,5,18.9702
+"Overige niet genoemde groenten, productie",Overige niet genoemde groenten,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,49,18.8435
+Blauwmaanzaad,Poppy seed,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),8,17.1796
+"Schorseneren, productie",Salsify,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),6,15.6728
+Wortelpeterselie,Root parsley,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),3,15.4126
+"Witlofwortel, productie",Witloof chicory root,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),2,15.206299999999999
+"Bieten, voeder-",Fodder beet,CBS dataset 85636ENG where applicable; otherwise CBS / WUR forage-yield statistics (verify crop and output basis),6,13.6609
+"Sla, overig, productie","Sla, overig",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,9,13.539
+"Stoksnijbonen en stokslabonen, productie",Stoksnijbonen en stokslabonen,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,9,13.0734
+Aardperen,Jerusalem artichoke,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),4,12.681799999999999
+"Prei, zomer, productie","Prei, zomer",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,4,11.1514
+"Waspeen, productie",Carrot; production vs seed distinguished,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),3,9.3994
+"Vlas, olie-. Lijnzaad niet van vezelvlas",Linseed / oil flax,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),3,6.5037
+"Selderij, bleek- en groen-, productie",Root / tuber crop; species-specific,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),2,4.657500000000001
+"Koolzaad, winter (incl. boterzaad)",Winter rapeseed,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),1,4.2483
+"Kruiden, productie",Kruiden,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,11,3.8777
+Notenbomen,Nut trees; species/bearing status required,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",3,3.0751000000000004
+Boekweit,Buckwheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",4,2.7453
+"Asperges, oppervlakte die productie oplevert","Asperges, oppervlakte die productie oplevert",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,3,2.5882
+Cichorei,Chicory root,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),2,2.2001
+"Overige niet genoemde bladgewassen, productie",Overige niet genoemde bladgewassen,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,8,2.155
+"Kersen, zoet",Sweet cherries,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",8,1.8742999999999999
+Wijndruiven,Wine grapes,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",5,1.6918
+"Courgette, productie",Courgette,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,1,1.3053
+"Andijvie, productie",Andijvie,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,1,0.9839
+Pruimen,Plums,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",6,0.9131
+"Waspeen, zaden en opkweekmateriaal",Carrot; production vs seed distinguished,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),2,0.8012
+"Bessen, rode",Redcurrants,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",7,0.7904
+"Overig kleinfruit (zoals kruisbessen, kiwi's)",Other fruit / perennial crop; species-specific,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",3,0.6902
+"Sla, radicchio rosso, productie","Sla, radicchio rosso",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,1,0.649
+"Vruchtbomen, overig, open grond",Other fruit / perennial crop; species-specific,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",6,0.249
+"Aardbeien open grond, productie",Strawberries; production system specified separately,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",2,0.24130000000000001
+"Koolrabi, productie",Root / tuber crop; species-specific,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),1,0.1109
+"Koolraap, productie",Swede / rutabaga,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),1,0.0835
+Frambozen,Raspberries,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",1,0.0642
+Bramen,Blackberries,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",2,0.0605
+"Aardbeien op stellingen, productie",Strawberries; production system specified separately,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",1,0.0597
+"Bessen, zwarte (opbrengst verwerkt voor verwerkende industrie)",Blackcurrants for processing,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",1,0.052
+"Overige pit- en steenvruchten (zoals perziken, tafeldruiven)",Other fruit / perennial crop; species-specific,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",1,0.0351
+"Paksoi, productie",Paksoi,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,1,0.0282
+"Aardbeien op stellingen, wachtbed",Strawberries; production system specified separately,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",1,0.0269
+"Rabarber, productie",Rabarber,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,1,0.0067

@@ -1,0 +1,62 @@
+model_category,production_role,protein_relevance,classification_confidence,crop_codes,area_ha,features
+Agri-environmental grass / field mixture,agri_environmental_management,none,high,1,420.566700000001,1955
+Agroforestry / food forest,mixed_perennial_food_system,multiple_food_products_possible,high,1,12.1637,14
+Animal-feed / forage crop,animal_feed,secondary_feed_protein,high,1,1868.0103,670
+Apple orchard establishment,perennial_fruit_orchard_establishment,none_or_secondary,high,1,1.7832,8
+"Apple orchard, established before current season",perennial_fruit_orchard,none_or_secondary,medium,1,29.9826,38
+Beans / Phaseolus vulgaris,edible_bean_species_end_use_unspecified,potential_human_protein_crop,medium,1,1.0444,2
+Cereal / Setaria specialty crop,grain_or_forage_end_use_unspecified,secondary_or_uncertain,medium,1,6.16,3
+Cereal / grain maize,food_or_feed_cereal,secondary_plant_protein,medium,1,1.7128,1
+Cereal / pseudocereal,human_food_and_or_animal_feed,secondary_plant_protein,high,10,4790.0189,1036
+Cereal / specialty oat crop,cereal_or_cover_crop_end_use_unspecified,secondary_or_uncertain,medium,1,72.8591,25
+Cereal / unspecified grain species,cereal_or_pseudocereal,secondary_plant_protein,medium,1,8.3773,9
+Chicory root for witloof production,root_crop_for_food_processing,not_a_primary_protein_crop,high,1,15.2063,2
+Fallow / temporarily uncultivated land,temporarily_uncultivated,none,high,2,37.2726,77
+Fodder root crop,animal_feed,secondary_feed_protein,high,1,13.6609,6
+Forage / green-manure legume,animal_feed_or_soil_improvement,forage_protein,high,6,308.2169,132
+Forage / green-manure legume,green_manure_or_catch_crop,forage_protein,high,2,10.811699999999998,9
+Forest / woody land,forestry_or_woody_cover,none,high,1,4.5677,11
+Fruit / blackberry crop,human_food_fruit_crop,none_or_secondary,high,1,0.0605,2
+Fruit / blackcurrant for processing,human_food_fruit_for_processing,none_or_secondary,high,1,0.052,1
+"Fruit / orchard crop, species unspecified",perennial_fruit_orchard,none_or_secondary,medium,1,0.249,6
+Fruit / plum crop,human_food_fruit_crop,none_or_secondary,high,1,0.9131,6
+Fruit / pome and stone fruit,human_food_fruit_crop,none_or_secondary,medium,1,0.0351,1
+Fruit / raspberry crop,human_food_fruit_crop,none_or_secondary,high,1,0.0642,1
+Fruit / redcurrant crop,human_food_fruit_crop,none_or_secondary,high,1,0.7904,7
+Fruit / small-fruit crop,human_food_small_fruit_crop,none_or_secondary,medium,1,0.6902,3
+Fruit / sweet cherry crop,human_food_fruit_crop,none_or_secondary,high,1,1.8743,8
+Grass / forage seed and cover crop,grass_seed_production,none_or_secondary_feed,high,6,74.8626,29
+Grassland / forage land,livestock_feed_or_grazing,forage_protein_possible,high,2,29187.99849999979,28259
+Green manure / cover / forage crop,green_manure_or_catch_crop,none,high,6,128.5414,501
+Green manure / cover / forage crop,soil_improvement_or_cover_or_feed,none,high,2,211.978,1209
+Human-edible legume / protein crop,human_food_legume,direct_human_protein_crop,high,5,291.37339999999995,50
+Human-edible legume / protein crop,human_food_legume,secondary_human_protein_crop,high,1,50.2055,10
+Industrial / fibre / biomass crop,industrial_or_biomass,none_for_food,high,4,231.3915,479
+Landscape / water / ecological feature,landscape_or_ecological_feature,none,high,25,2240.4935,28652
+Legume / field beans,food_or_feed_legume,direct_plant_protein_potential,medium,1,140.2564,100
+Legume seed / non-consumption crop,non_food_seed_or_other_use,none_for_human_food,high,1,0.0159,1
+Natural grassland with agricultural activity,low_yield_grassland_and_forage,forage_protein_possible,high,1,4453.92070000001,4865
+Nature area,nature_conservation,none,high,1,4570.37980000001,1064
+Nature-oriented grassland,nature_conservation_or_low-intensity_management,none,high,1,229.6756,171
+Nut orchard / nut trees,perennial_nut_crop,secondary_plant_protein,medium,1,3.0751,3
+Oilseed crop,food_oil_or_industrial_oil,secondary_byproduct_protein,high,4,74.6564,24
+Onion planting material / propagation,seed_or_planting_material,none,high,2,211.1424,73
+Ornamental / nursery horticulture,non_food_horticulture,none,high,41,1487.545900000001,692
+Pear orchard establishment,perennial_fruit_orchard_establishment,none_or_secondary,high,1,3.2923,5
+"Pear orchard, established before current season",perennial_fruit_orchard,none_or_secondary,medium,1,14.6524,28
+Pollinator / cover / soil-management crop,biodiversity_or_soil_management,none,high,3,116.6657,306
+Potato crop / special pest-management registration,potato_crop_with_special_management_code,none_or_secondary,review,1,11.8593,2
+Potato seed / planting material,seed_or_planting_material,none_or_secondary,high,2,425.87019999999995,82
+Root / industrial crop (chicory),root_crop_for_food_or_processing,not_a_primary_protein_crop,medium,1,2.2001,2
+Root / tuber / vegetable crop,human_food_or_industrial_crop,secondary_plant_protein,high,13,5154.47,964
+Sorghum / sudangrass,forage_or_green_manure_crop,secondary_feed_or_plant_protein,medium,1,0.1385,1
+Specialty seed / birdseed crop,seed_crop_specialty_use,uncertain_non_primary_human_food,medium,1,19.1676,9
+Sweet corn / human-food maize,human_food_vegetable,secondary_plant_protein,high,1,52.0209,30
+Unspecified arable crop,unspecified_arable_production,unknown,review,1,15.513,13
+Vegetable / bulb crop (onions),human_food_crop,none_or_secondary,high,2,1007.4782,172
+Vegetable / herb crop,human_food_crop,none_or_secondary,high,25,669.0099,246
+Vegetable / herb crop,human_food_crop,secondary_plant_protein,high,2,96.6258,53
+Vegetable / herb crop,seed_or_propagation_material,none_or_secondary,high,5,2.5166,8
+Wetland biomass crop / cattail,wetland_biomass_or_feed_crop,none,high,1,4.7393,14
+Wine grapes / perennial beverage crop,wine_grape_for_processing,not_a_protein_crop,high,1,1.6918,5
+Woody / reed / biomass land use,biomass_or_wood_production,none,high,6,32.4137,151

@@ -1,0 +1,14 @@
+﻿production_role,gewas,gewascode,v4_yield_group,v4_yield_source_crop,yield_t_ha,yield_n_years,yield_years_used,parcels,area_ha,estimated_production_t
+food,"Bieten, suiker-",256,Sugar beet,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),81.825,4.0,"2022, 2023, 2024, 2025",315,1988.1767,162682.55847750002
+food,"Aardappelen, consumptie",2014,Ware potatoes,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),47.425,4.0,"2022, 2023, 2024, 2025",426,2447.2622,116061.409835
+forage,"Mais, snij-",259,Silage maize,CBS dataset 85636ENG where applicable; otherwise CBS / WUR forage-yield statistics (verify crop and output basis),41.733333333333334,3.0,"2023, 2024, 2025",670,1868.0103,77958.29652
+food,"Uien, gele zaai-",6660,"Uien, gele zaai-",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,46.70000000000001,3.0,"2023, 2024, 2025",144,820.584,38321.272800000006
+food,"Tarwe, winter-",233,Winter wheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",8.575,4.0,"2022, 2023, 2024, 2025",651,3725.1646,31943.286444999998
+food,"Uien, rode zaai-",6664,"Uien, rode zaai-",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,44.93333333333334,3.0,"2023, 2024, 2025",28,186.8942,8397.779386666667
+food,"Gerst, winter-",235,Winter barley,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",7.699999999999999,4.0,"2022, 2023, 2024, 2025",94,496.488,3822.9575999999997
+food,"Tarwe, zomer-",234,Spring wheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",6.875,4.0,"2022, 2023, 2024, 2025",83,234.3653,1611.2614375
+food,"Gerst, zomer-",236,Spring barley,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",7.0249999999999995,4.0,"2022, 2023, 2024, 2025",69,145.9424,1025.24536
+food,Haver,238,Oats,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",5.05,4.0,"2022, 2023, 2024, 2025",93,138.6485,700.1749249999999
+food,"Rogge, korrelgewas",7130,Grain rye,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",3.75,4.0,"2022, 2023, 2024, 2025",12,17.9142,67.17825
+food,Triticale,314,Triticale,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",4.824999999999999,4.0,"2022, 2023, 2024, 2025",18,12.3979,59.81986749999999
+food,Naakte haver,6636,Oats,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",5.05,4.0,"2022, 2023, 2024, 2025",8,1.8824,9.50612

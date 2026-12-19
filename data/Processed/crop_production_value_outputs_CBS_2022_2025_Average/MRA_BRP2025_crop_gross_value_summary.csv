@@ -1,0 +1,14 @@
+﻿production_role,gewas,gewascode,v4_yield_group,price_category,price_eur_per_t,value_status,parcels,area_ha,estimated_production_t,gross_value_eur,gross_value_eur_per_ha
+food,"Aardappelen, consumptie",2014,Ware potatoes,Ware potatoes,273.09999999999997,valued,426,2447.2622,116061.409835,31696371.025938496,12951.767499999998
+food,"Uien, gele zaai-",6660,"Uien, gele zaai-",Seed onions,331.0,valued,144,820.584,38321.272800000006,12684341.296800002,15457.700000000004
+food,"Bieten, suiker-",256,Sugar beet,Sugar beet (16% sugar standard),69.80000000000001,valued,315,1988.1767,162682.55847750002,11355242.581729501,5711.385000000001
+food,"Tarwe, winter-",233,Winter wheat,Wheat,200.6,valued,651,3725.1646,31943.286444999998,6407823.260866999,1720.1449999999995
+food,"Uien, rode zaai-",6664,"Uien, rode zaai-",Seed onions,331.0,valued,28,186.8942,8397.779386666667,2779664.9769866667,14872.933333333332
+food,"Gerst, winter-",235,Winter barley,Barley,196.29999999999998,valued,94,496.488,3822.9575999999997,750446.5768799998,1511.5099999999998
+food,"Tarwe, zomer-",234,Spring wheat,Wheat,200.6,valued,83,234.3653,1611.2614375,323219.04436249996,1379.125
+food,"Gerst, zomer-",236,Spring barley,Barley,196.29999999999998,valued,69,145.9424,1025.24536,201255.664168,1379.0075
+food,Haver,238,Oats,,,production estimated; no price match,93,138.6485,700.1749249999999,,
+food,Naakte haver,6636,Oats,,,production estimated; no price match,8,1.8824,9.50612,,
+food,"Rogge, korrelgewas",7130,Grain rye,,,production estimated; no price match,12,17.9142,67.17825,,
+food,Triticale,314,Triticale,,,production estimated; no price match,18,12.3979,59.81986749999999,,
+forage,"Mais, snij-",259,Silage maize,,,production estimated; no price match,670,1868.0103,77958.29652,,

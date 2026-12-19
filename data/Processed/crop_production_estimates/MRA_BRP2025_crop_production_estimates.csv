@@ -1,0 +1,14 @@
+﻿production_role,gewas,gewascode,v4_yield_group,v4_yield_source_crop,yield_t_ha,parcels,area_ha,estimated_production_t
+food,"Bieten, suiker-",256,Sugar beet,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),91.2,315,1988.1767,181321.71504
+food,"Aardappelen, consumptie",2014,Ware potatoes,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),50.8,426,2447.2622,124320.91975999999
+forage,"Mais, snij-",259,Silage maize,CBS dataset 85636ENG where applicable; otherwise CBS / WUR forage-yield statistics (verify crop and output basis),47.3,670,1868.0103,88356.88719
+food,"Uien, gele zaai-",6660,"Uien, gele zaai-",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,54.3,144,820.584,44557.7112
+food,"Tarwe, winter-",233,Winter wheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",9.5,651,3725.1646,35389.0637
+food,"Uien, rode zaai-",6664,"Uien, rode zaai-",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,48.5,28,186.8942,9064.3687
+food,"Gerst, winter-",235,Winter barley,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",8.6,94,496.488,4269.7968
+food,"Tarwe, zomer-",234,Spring wheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",6.6,83,234.3653,1546.81098
+food,"Gerst, zomer-",236,Spring barley,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",6.7,69,145.9424,977.81408
+food,Haver,238,Oats,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",4.7,93,138.6485,651.64795
+food,Triticale,314,Triticale,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",5.4,18,12.3979,66.94866
+food,"Rogge, korrelgewas",7130,Grain rye,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",3.5,12,17.9142,62.6997
+food,Naakte haver,6636,Oats,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",4.7,8,1.8824,8.847280000000001

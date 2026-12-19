@@ -1,0 +1,8 @@
+metric,value,unit,interpretation
+Agrimatie dairy revenue per cow,5648.0,€/dairy cow/year,Dairy-only benchmark
+Agrimatie paid costs + depreciation per cow,4369.0,€/dairy cow/year,Dairy-only benchmark
+Dairy benchmark residual per cow,1279.0,€/dairy cow/year,Revenue less paid costs and depreciation
+Fixed reported cattle population (all identified cattle holdings),64669.0,head,Reported cattle count; mixed and pure holdings
+Estimated cattle-associated area,26950.62129184824,ha,Observed pure area + estimated mixed area
+"Annual benchmark residual, total (dairy proxy)",82711651.0,€/year,Proxy: dairy residual applied to all cattle
+Annual benchmark residual per cattle-associated hectare (dairy proxy),3069.007207823361,€/ha/year,Proxy: dairy residual applied to all cattle

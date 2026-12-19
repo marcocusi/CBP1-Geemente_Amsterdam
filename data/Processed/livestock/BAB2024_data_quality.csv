@@ -1,0 +1,13 @@
+﻿check,value,interpretation
+source_rows,68898,Rows in the original BAB CSV
+unique_holders_source,27599,Distinct pseudonymised holding IDs
+unique_coordinate_pairs_source,30734,"Distinct X/Y pairs, including invalid placeholders"
+rows_with_valid_coordinates,68894,Rows with non-null X/Y and neither coordinate equal to zero; duplicates retained
+rows_with_invalid_coordinates,4,Rows excluded from point layers and exported separately
+exact_duplicate_rows_after_first_occurrence,180,Exact duplicate copies; preserved in raw layer and excluded only from deduplicated layer
+rows_in_deduplicated_valid_layer,68714,Valid coordinate rows after exact duplicate removal
+unique_holding_location_pairs,31278,Distinct rel_anoniem + X + Y combinations
+unique_holding_location_species,33385,Distinct rel_anoniem + X + Y + livestock group combinations
+missing_animal_counts_source,2821,Missing values remain missing; they are not set to zero
+missing_PAND_ID_source,68898,PAND_ID field is entirely missing in this extract
+crs_assigned,EPSG:28992,Working CRS assumption; verify overlay against MRA boundary

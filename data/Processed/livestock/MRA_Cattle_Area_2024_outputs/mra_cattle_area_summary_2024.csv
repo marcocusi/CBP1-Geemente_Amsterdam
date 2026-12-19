@@ -1,0 +1,14 @@
+metric,value,unit
+MRA candidate holdings,600.0,holdings
+Cattle holdings with reported productive area,535.0,holdings
+Pure cattle reference holdings,186.0,holdings
+Mixed cattle holdings,349.0,holdings
+Reported cattle population,64669.0,head
+Mean density on pure cattle holdings,2.429620716776391,head/ha
+SD of pure-holding density,1.6398474683428328,head/ha
+Median pure-holding density,2.2243609348961817,head/ha
+Observed productive area on pure cattle holdings,11937.99,ha
+Estimated cattle area on mixed holdings,15012.63129184824,ha
+TOTAL ESTIMATED CATTLE AREA IN MRA,26950.62129184824,ha
+Implied overall cattle density,2.3995365190174835,head/ha
+Mixed holdings where estimate exceeds reported productive area,72.0,holdings

@@ -1,0 +1,16 @@
+metric,value,unit
+Pure cattle holdings,186.0,holdings
+Mixed cattle holdings,349.0,holdings
+Total cattle holdings,535.0,holdings
+Cattle on pure holdings,28194.0,head
+Cattle on mixed holdings,36475.0,head
+Total reported cattle,64669.0,head
+Mean density on pure holdings,2.429620716776391,head/ha
+SD of pure-holding density,1.6398474683428328,head/ha
+Median density on pure holdings,2.2243609348961817,head/ha
+Observed area on pure holdings,11937.99,ha
+Estimated cattle area on mixed holdings,15012.63129184824,ha
+Total estimated cattle-associated area,26950.62129184824,ha
+Total area using mean + 1 SD for mixed holdings,20901.07764210953,ha
+Total area using mean - 1 SD for mixed holdings,58122.13218555107,ha
+Total area using median density for mixed holdings,28335.9582558588,ha

@@ -1,0 +1,6 @@
+input,value,reference_period,source,url_or_path
+MRA cattle population and land area,64669 head; 26950.62 ha,2024,Project processed area-allocation output,/Users/marcocusinato/Desktop/Challenge Based Project 1/PROJECT/data/Processed/livestock/MRA_Cattle_Area_2024_outputs/mra_cattle_area_summary_2024.csv
+National dairy cattle,2498 thousand,2024,"CBS/WUM, Dierlijke mest en mineralen 2024, table 3.3.1",https://www.cbs.nl/-/media/_pdf/2026/39/bijlage2-2026-09-18-cbs-nl-manure-production.pdf#page=10
+National beef cattle,1148 thousand,2024,"CBS/WUM, Dierlijke mest en mineralen 2024, table 3.3.1",https://www.cbs.nl/-/media/_pdf/2026/39/bijlage2-2026-09-18-cbs-nl-manure-production.pdf#page=10
+Dairy revenue and costs,€5648 revenue; €4369 costs/head/year,2022–2024 average,"Agrimatie, Economy of dairy farms by milk production per hectare",https://agrimatie.nl/ThemaResultaat.aspx?indicatorID=8012&subpubID=2232&themaID=2278
+Beef revenue and attributable costs,€1378 revenue; €993 attributable costs/head/year,Long-term normative budget (WUR report 1503),"WUR Livestock Research report 1503, section 2.3, suckler-cow budget",https://edepot.wur.nl/672233#page=24

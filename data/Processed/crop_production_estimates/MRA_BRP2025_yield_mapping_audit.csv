@@ -1,0 +1,78 @@
+﻿production_role,v4_agronomic_group,v4_yield_group,v4_yield_source_crop,v4_yield_eligible,estimate_status,parcels,area_ha
+conditional,"Root, tuber or beet crop",Seed potatoes,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),conditional,conditional classification,82,425.8702
+conditional,Forage legume / legume seed crop,Forage legume / legume seed crop,CBS / WUR forage-legume or seed-yield statistics; exact source to verify,conditional,conditional classification,123,264.7398
+conditional,Field bean (Vicia faba); end use unspecified,Field bean (Vicia faba); end use unspecified,CBS / WUR field-bean or common-bean yield statistics; exact crop/use match required,conditional,conditional classification,100,140.2564
+conditional,Cereal used as cover / catch crop or end use unresolved,Cereal used as cover / catch crop or end use unresolved,WUR / official cover-crop biomass data; source not yet selected,conditional,conditional classification,25,72.8591
+conditional,Cereal / pseudocereal; crop-specific type retained in yield_group,Other / mixed cereal; specific type required,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",conditional,conditional classification,21,43.5629
+conditional,Fruit / orchard / perennial food system,Apples; orchard age/bearing status required,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",conditional,conditional classification,46,31.7658
+conditional,Fruit / orchard / perennial food system,Pears; orchard age/bearing status required,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",conditional,conditional classification,33,17.9447
+conditional,Unspecified arable crop; crop identity unavailable,,No defensible crop-specific source until underlying crop is identified,no,conditional classification,13,15.513
+conditional,Fruit / orchard / perennial food system,Food forest; multi-product system,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",conditional,conditional classification,14,12.1637
+conditional,Cereal / pseudocereal; crop-specific type retained in yield_group,Setaria,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",conditional,conditional classification,3,6.16
+conditional,Vegetable / herb / bulb crop,Spinazie,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,conditional,conditional classification,2,1.5709
+conditional,Common bean (Phaseolus vulgaris); end use unspecified,Common bean (Phaseolus vulgaris); end use unspecified,CBS / WUR field-bean or common-bean yield statistics; exact crop/use match required,conditional,conditional classification,2,1.0444
+conditional,Sorghum / sudangrass; grain versus forage use unresolved,Sorghum / sudangrass; grain vs forage unresolved,CBS dataset 85636ENG where applicable; otherwise CBS / WUR forage-yield statistics (verify crop and output basis),conditional,conditional classification,1,0.1385
+conditional,Vegetable / herb / bulb crop,Witte kool,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,conditional,conditional classification,2,0.0838
+conditional,Vegetable / herb / bulb crop,Overige niet genoemde groenten,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,conditional,conditional classification,1,0.0457
+conditional,Vegetable / herb / bulb crop,Savooiekool,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,conditional,conditional classification,1,0.015
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Winter wheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,estimated,651,3725.1646
+food,"Root, tuber or beet crop",Ware potatoes,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,estimated,426,2447.2622
+food,"Root, tuber or beet crop",Sugar beet,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,estimated,315,1988.1767
+food,Vegetable / herb / bulb crop,"Uien, gele zaai-",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,estimated,144,820.584
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Winter barley,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,estimated,94,496.488
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Spring wheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,estimated,83,234.3653
+food,"Root, tuber or beet crop",Red beet,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,50,229.025
+food,Vegetable / herb / bulb crop,Spruitkool/spruitjes,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,28,221.4034
+food,"Root, tuber or beet crop",Carrot; production vs seed distinguished,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,48,206.2083
+food,Vegetable / herb / bulb crop,"Uien, rode zaai-",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,estimated,28,186.8942
+food,"Root, tuber or beet crop",Root / tuber crop; species-specific,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,93,182.602
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Spring barley,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,estimated,69,145.9424
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Oats,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,estimated,101,140.5309
+food,Vegetable / herb / bulb crop,Stamsperziebonen (=stamslabonen),CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,44,83.5524
+food,Vegetable / herb / bulb crop,Spinazie,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,15,78.1466
+food,Vegetable / herb / bulb crop,Knoflook,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,15,76.66460000000001
+food,"Root, tuber or beet crop",Parsnip,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,23,73.5589
+food,Vegetable / herb / bulb crop,Witte kool,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,44,65.2519
+food,Vegetable / herb / bulb crop,Broccoli,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,22,58.102199999999996
+food,Sweet corn / human-food maize,Sweet corn / grain for human consumption,CBS agricultural / horticultural crop statistics; exact sweet-corn variable to verify,yes,no CBS yield match,30,52.0209
+food,Oilseed crop,Sunflower seed,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),yes,no CBS yield match,12,46.7248
+food,Vegetable / herb / bulb crop,Peterselie,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,6,23.6155
+food,Vegetable / herb / bulb crop,"Prei, winter",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,8,20.6224
+food,Vegetable / herb / bulb crop,Rodekool,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,5,18.9702
+food,Vegetable / herb / bulb crop,Overige niet genoemde groenten,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,49,18.8435
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Grain rye,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,estimated,12,17.9142
+food,Oilseed crop,Poppy seed,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),yes,no CBS yield match,8,17.1796
+food,"Root, tuber or beet crop",Salsify,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,6,15.6728
+food,"Root, tuber or beet crop",Root parsley,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,3,15.4126
+food,"Root, tuber or beet crop",Witloof chicory root,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,2,15.206299999999999
+food,Vegetable / herb / bulb crop,"Sla, overig",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,9,13.539
+food,Vegetable / herb / bulb crop,Stoksnijbonen en stokslabonen,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,9,13.0734
+food,"Root, tuber or beet crop",Jerusalem artichoke,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,4,12.681799999999999
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Triticale,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,estimated,18,12.3979
+food,Vegetable / herb / bulb crop,"Prei, zomer",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,4,11.1514
+food,Oilseed crop,Linseed / oil flax,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),yes,no CBS yield match,3,6.5037
+food,Oilseed crop,Winter rapeseed,CBS dataset 85636ENG or specialist oilseed statistics (candidate; exact variable to verify),yes,no CBS yield match,1,4.2483
+food,Vegetable / herb / bulb crop,Kruiden,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,11,3.8777
+food,Fruit / orchard / perennial food system,Nut trees; species/bearing status required,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,3,3.0751000000000004
+food,Cereal / pseudocereal; crop-specific type retained in yield_group,Buckwheat,"CBS dataset 85636ENG (candidate; verify exact crop variable, units and provincial availability)",yes,no CBS yield match,4,2.7453
+food,Vegetable / herb / bulb crop,"Asperges, oppervlakte die productie oplevert",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,3,2.5882
+food,"Root, tuber or beet crop",Chicory root,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,2,2.2001
+food,Vegetable / herb / bulb crop,Overige niet genoemde bladgewassen,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,8,2.155
+food,Fruit / orchard / perennial food system,Sweet cherries,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,8,1.8742999999999999
+food,Fruit / orchard / perennial food system,Wine grapes,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,5,1.6918
+food,Vegetable / herb / bulb crop,Courgette,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,1,1.3053
+food,Vegetable / herb / bulb crop,Andijvie,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,1,0.9839
+food,Fruit / orchard / perennial food system,Other fruit / perennial crop; species-specific,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,10,0.9742999999999999
+food,Fruit / orchard / perennial food system,Plums,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,6,0.9131
+food,Fruit / orchard / perennial food system,Redcurrants,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,7,0.7904
+food,Vegetable / herb / bulb crop,"Sla, radicchio rosso",CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,1,0.649
+food,Fruit / orchard / perennial food system,Strawberries; production system specified separately,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,4,0.3279
+food,"Root, tuber or beet crop",Swede / rutabaga,CBS dataset 85636ENG for major arable crops (candidate); CBS horticulture statistics for other roots/vegetables (verify),yes,no CBS yield match,1,0.0835
+food,Fruit / orchard / perennial food system,Raspberries,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,1,0.0642
+food,Fruit / orchard / perennial food system,Blackberries,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,2,0.0605
+food,Fruit / orchard / perennial food system,Blackcurrants for processing,"CBS fruit/horticulture statistics; exact crop, bearing status and production system to verify",yes,no CBS yield match,1,0.052
+food,Vegetable / herb / bulb crop,Paksoi,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,1,0.0282
+food,Vegetable / herb / bulb crop,Rabarber,CBS horticulture / open-field vegetable statistics; exact crop and production-system match to verify,yes,no CBS yield match,1,0.0067
+forage,"Permanent, temporary or natural grassland","Permanent, temporary or natural grassland",CBS / WUR grassland and forage dry-matter statistics; exact source to verify,yes,no CBS yield match,33124,33641.9192
+forage,Maize forage / silage / energy crop,Silage maize,CBS dataset 85636ENG where applicable; otherwise CBS / WUR forage-yield statistics (verify crop and output basis),yes,estimated,670,1868.0103
+forage,Cultivated forage / animal-feed crop,Fodder beet,CBS dataset 85636ENG where applicable; otherwise CBS / WUR forage-yield statistics (verify crop and output basis),yes,no CBS yield match,6,13.6609
