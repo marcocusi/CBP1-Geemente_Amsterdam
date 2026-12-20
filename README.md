@@ -4,6 +4,8 @@
 
 This project investigates the potential transition from cattle production towards plant-based protein production in the Metropolitan Region of Amsterdam (MRA). It combines spatial analysis, agricultural data, soil characteristics, crop yields, and economic modelling to explore alternative agricultural land-use scenarios.
 
+The folder "CLD" includes the notebooks and data used for the second part of the project, regarding the construction of a CLD for protein transition in the MRA.
+
 ## Repository structure
 
 - **`data/Raw/`** — Original datasets downloaded from external sources, including agricultural parcels, livestock records, soil data, and administrative boundaries.
