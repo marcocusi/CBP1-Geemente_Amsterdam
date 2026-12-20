@@ -1,1 +1,2 @@
-
+This folder contains the notebook used to create the CLD. It works in the following way:
+Extracts signed causal links from articles in input/ and writes output/cld_output.xlsx (sheets Elements and Connections) for import into Kumu. A local language model (qwen2.5:7b-instruct) is used to extracts candidate links, each checked against the source text. Results are aggregated to one connection per variable pair. An optional verification model (gemma3:12b) checks signs. The model is limited, so double check is sugested.
