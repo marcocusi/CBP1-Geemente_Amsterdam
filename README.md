@@ -12,7 +12,7 @@ The folder "CLD" includes the notebooks and data used for the second part of the
 - **`data/Processed/`** — Cleaned and transformed datasets generated through the processing workflows. These include crop classifications, soil overlays, livestock allocations, and economic calculations.
 - **`data/Processed/outputs/`** — Outputs from specific modelling workflows, including livestock parcel allocation.
 - **Jupyter notebooks (`.ipynb`)** — Data-processing, analysis, and modelling workflows. These document the sources, assumptions, calculations, and generation of results.
-- **QGIS files** — Projects and visualisations used to inspect and present spatial results.
+- ** CLD/ ** - Includes notebooks and data for part 2 of the project
 
 *Note: The current file organisation is provisional. The final version of the project will have a clearer and more consistent structure.*
 
